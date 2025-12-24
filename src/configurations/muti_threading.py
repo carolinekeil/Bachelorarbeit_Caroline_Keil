@@ -1,0 +1,9 @@
+#Configure Multi Threading
+NUM_THREADS = 20
+MAX_ATTEMPTS = 3
+
+
+
+
+#FOR LLM EVALUATOR:
+NUM_THREADS_EVAL = 10

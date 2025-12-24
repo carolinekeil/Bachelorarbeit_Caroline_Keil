@@ -1,0 +1,15 @@
+
+# JetBrains / PyCharm
+.idea/
+*.iml
+
+
+# Python virtualenv
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+ # OS / misc
+.DS_Store
+Thumbs.db
